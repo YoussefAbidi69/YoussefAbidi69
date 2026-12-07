@@ -1,184 +1,171 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Youssef%20Abidi&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=58&descSize=18" alt="Youssef Abidi — Cloud & DevOps Engineer" />
-</p>
+<a href="https://youssefabidi.me/">
+  <img src="./assets/header.svg" alt="Youssef Abidi — Cloud & DevOps Engineer" width="100%" />
+</a>
 
 <p align="center">
-  <a href="https://youssefabidi.me/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Kubernetes+%E2%80%A2+GitOps+%E2%80%A2+Infrastructure+as+Code;CI%2FCD+pipelines+with+security+built+in;Self-healing+systems+on+Azure+%26+OpenStack;If+you+do+it+twice%2C+automate+it." alt="Typing SVG" />
-  </a>
+  <a href="https://youssefabidi.me/"><img src="https://img.shields.io/badge/youssefabidi.me-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" /></a>
+  <a href="https://www.linkedin.com/in/youssef-abidi-/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+  <a href="mailto:youssef.abidi@esprit.tn"><img src="https://img.shields.io/badge/youssef.abidi@esprit.tn-0d1117?style=for-the-badge&logo=maildotru&logoColor=D14836" /></a>
+  <a href="https://hub.docker.com/u/youssefabidi1"><img src="https://img.shields.io/badge/Docker%20Hub-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" /></a>
 </p>
 
-<p align="center">
-  <a href="https://youssefabidi.me/"><img src="https://img.shields.io/badge/Portfolio-youssefabidi.me-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/youssefabidi"><img src="https://img.shields.io/badge/LinkedIn-Youssef%20Abidi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<br/>
 
----
+I'm a **Cloud Engineering student at ESPRIT** (Tunisia) who builds the platform side of software:
+clusters that come up from git, pipelines that ship on every push, and monitoring that tells you before your users do.
 
-## `$ whoami`
-
-```yaml
-name:        Youssef Abidi
-role:        Cloud Engineering Student — ESPRIT (Engineering Cycle, Cloud track)
-location:    Tunis, Tunisia 🇹🇳
-focus:       [Kubernetes, GitOps, DevSecOps, IaC, Observability]
-currently:   End-of-study internship (PFE) — Cloud & AI @ Next Step
-languages:   [Arabic, French, English]
-motto:       "Declarative, versioned, automated — or it didn't happen."
+```diff
++ Everything as code      →  Terraform · Ansible · Kustomize · Helm
++ Git as source of truth  →  Argo CD App-of-Apps, sync waves, self-heal & prune
++ No hand-built images    →  Kaniko in-cluster builds, no Docker-in-Docker
++ Observe, then automate  →  Prometheus · Grafana · Alertmanager
 ```
 
-I design and automate cloud platforms: from provisioning infrastructure with **Terraform** and **Ansible**,
-to shipping microservices through **Jenkins** and **ArgoCD**, to watching them with **Prometheus** and **Grafana**.
-I care about pipelines that are reproducible, secure by default, and able to heal themselves.
+<br/>
 
----
-
-## 🏗️ What I Build
+## ◆ Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ GitOps & CI/CD
-- Jenkins pipelines with Kaniko image builds
-- ArgoCD ApplicationSets, two-repo GitOps pattern
-- Kustomize overlays for `dev` / `staging` / `prod`
+### ☁️ [E-commerce GitOps on Azure](https://github.com/YoussefAbidi69/gitops-ecommerce)
+<sub>Internship · Excellia · 2026</sub>
+
+8 Spring Boot microservices + Angular UI on a **self-managed kubeadm cluster on Azure**.
+Argo CD runs an **App of Apps** with sync waves: `platform` → `data` → `app`.
+GitLab CI builds each image, pushes to GHCR and bumps the tag with Kustomize.
+
+`Argo CD` `Kustomize` `GitLab CI` `CloudNativePG` `PgBouncer` `Kafka · Strimzi` `MongoDB` `Traefik` `cert-manager`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 DevSecOps
-- Security gates: SonarQube, Trivy
-- Secrets with Sealed Secrets
-- Policy & runtime security: Kyverno, Falco
+### ⚙️ [DevOps & GitOps CI/CD Platform](https://github.com/YoussefAbidi69/gitops-demo-app)
+<sub>Personal project · 2026</sub>
+
+A git push reaches the cluster with **zero manual steps**. Jenkins runs as a Kubernetes agent,
+**Kaniko** builds without Docker-in-Docker, Argo CD syncs from a separate GitOps repo,
+and Alertmanager emails when something breaks.
+
+`Jenkins` `Kaniko` `Helm` `Argo CD` `Kind` `NGINX Ingress` `Prometheus` `Grafana` `Alertmanager`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☁️ Cloud & IaC
-- Self-managed Kubernetes on Azure & AKS
-- Private cloud with OpenStack
-- Terraform provisioning, Ansible configuration
+### 🏗️ [PI Cloud — TrustedWork](https://github.com/YoussefAbidi69/TrustedWork-Tunisia-)
+<sub>Academic project · 2026</sub>
+
+A private cloud we installed ourselves: **OpenStack IaaS** automated with Ansible,
+Kubernetes on top, and TrustedWork — a freelancing platform of Spring Cloud microservices
+(Eureka, API Gateway) with Angular front/back-offices and Python AI/ML services.
+
+`OpenStack` `Ansible` `Kubernetes` `Docker Compose` `Spring Cloud` `Angular` `Flask`
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 Observability & Reliability
-- Prometheus, Grafana, AlertManager
-- Auto-remediation loops on Kubernetes
-- Monitoring, alerting & outage reporting
+### 🪪 [Visitor Management System](https://github.com/YoussefAbidi69/ASE_stage)
+<sub>Internship · ASE — Autonomous Systems Engineering · 2025</sub>
+
+Badge-based check-in with **barcode & RFID readers**, a full visit history,
+an admin dashboard and PDF/CSV report exports.
+
+`Spring Boot` `Angular` `MySQL`
 
 </td>
 </tr>
 </table>
 
----
-
-## 🔄 How I Ship Software
+<details>
+<summary><b>How the Azure GitOps repo syncs</b> &nbsp;<sub>(click to expand)</sub></summary>
+<br/>
 
 ```mermaid
 flowchart LR
-    A[👨‍💻 git push] --> B[Jenkins CI]
-    B --> C{Quality & Security<br/>SonarQube · Trivy}
-    C -->|pass| D[Kaniko build]
-    D --> E[(Docker Hub)]
-    E --> F[GitOps repo<br/>Kustomize overlays]
-    F --> G[ArgoCD]
-    G --> H[☸️ Kubernetes<br/>AKS / Azure]
-    H --> I[Prometheus · Grafana]
-    I -->|alert| J[AlertManager]
-    J -.->|auto-remediation| H
+    dev([git push]) --> ci[GitLab CI<br/>build & push]
+    ci --> reg[(GHCR)]
+    ci -->|kustomize edit set image| repo[gitops-ecommerce]
+    repo --> root{{Argo CD<br/>root app}}
+    root --> p[platform · wave 0<br/>namespaces · storage · issuers]
+    root --> d[data · wave 1<br/>CNPG · Kafka · MongoDB]
+    root --> a[app · wave 2<br/>8 services · UI · ingress]
+    p --> k8s[(kubeadm cluster<br/>on Azure)]
+    d --> k8s
+    a --> k8s
 ```
 
----
+`platform` syncs without prune, so a namespace or StorageClass is never deleted by accident; `data` and `app` sync with prune + self-heal.
+</details>
 
-## 🚀 Featured Work
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
-| Project | Description | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| **GitOps on Azure** · *Internship @ EXCELLIA Solutions* | GitOps deployment of a microservices application on a self-managed Kubernetes cluster on Azure | Kubernetes · ArgoCD · Azure · Jenkins |
-| **DevSecOps Platform** | End-to-end GitOps pipeline with environment overlays, IaC provisioning and security gates, evolving toward a full DevSecOps posture | Jenkins · ArgoCD · Kustomize · Terraform · Trivy |
-| **Self-Healing App** | Multi-tier application with a Prometheus → AlertManager → Kubernetes auto-remediation feedback loop | Prometheus · AlertManager · Kubernetes |
-| [**NetPulse**](https://github.com/YoussefAbidi69/netpulse) | Internet connection monitor with auto-recovery, speed tests, phone alerts and outage reports | Docker · Linux · Python |
-| **Project Management App** | Spring Boot + Angular app with dedicated Jenkins CI pipelines for backend and frontend | Spring Boot · Angular · Jenkins |
+| [worldcup-prediction-ml](https://github.com/YoussefAbidi69/worldcup-prediction-ml) | World Cup match predictor with ELO ratings and team form, plus an interactive dashboard | Python · Flask · scikit-learn · Chart.js |
+| [Smart_Call_Center](https://github.com/YoussefAbidi69/Smart_Call_Center) | REST API for calls, agents and AI systems with OpenAPI docs | Spring Boot · JPA · MapStruct · MySQL |
+| [GameMasterFX](https://github.com/YoussefAbidi69/GameMasterFX) | E-sports platform for tournaments, teams and players, web + desktop | JavaFX · Symfony · MySQL |
+| [Integraation_QT](https://github.com/YoussefAbidi69/Integraation_QT) | Factory management app connected to an Arduino board | C++ · Qt · Arduino |
+| [portfolio-app](https://github.com/YoussefAbidi69/portfolio-app) | My portfolio — data-driven, JSON content, i18n FR/EN/DE | Angular 18 |
 
----
+</details>
 
-## 🧰 Tech Stack
+<br/>
 
-**Cloud & Virtualization**
+## ◆ Experience
+
+| | Role | Company | Focus |
+|:-:|---|---|---|
+| **2026** | DevOps & Cloud Intern | Excellia | GitOps, Kubernetes on Azure, CI/CD, monitoring & alerting |
+| **2025** | Web Development Intern | ASE — Autonomous Systems Engineering | Full-stack visitor management platform |
+| **now** | Engineering Student, Cloud track | ESPRIT | Cloud, virtualization, storage, cloud security |
+
+<br/>
+
+## ◆ Toolbox
+
+<table>
+<tr><td><b>Cloud</b></td><td><img src="https://skillicons.dev/icons?i=azure,aws,gcp&theme=dark&perline=12" height="40" /> &nbsp; <img src="https://img.shields.io/badge/OpenStack-161b22?style=flat-square&logo=openstack&logoColor=ED1944" height="26" /></td></tr>
+<tr><td><b>Containers & GitOps</b></td><td><img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Argo%20CD-161b22?style=flat-square&logo=argo&logoColor=EF7B4D" height="26" /> <img src="https://img.shields.io/badge/Helm-161b22?style=flat-square&logo=helm&logoColor=white" height="26" /> <img src="https://img.shields.io/badge/Kustomize-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5" height="26" /></td></tr>
+<tr><td><b>CI/CD & IaC</b></td><td><img src="https://skillicons.dev/icons?i=jenkins,gitlab,githubactions,terraform,ansible&theme=dark" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Kaniko-161b22?style=flat-square&logo=googlecloud&logoColor=F59E0B" height="26" /></td></tr>
+<tr><td><b>Observability</b></td><td><img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Alertmanager-161b22?style=flat-square&logo=prometheus&logoColor=E6522C" height="26" /></td></tr>
+<tr><td><b>Data & Messaging</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka&theme=dark" height="40" /></td></tr>
+<tr><td><b>Networking</b></td><td><img src="https://skillicons.dev/icons?i=nginx&theme=dark" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Traefik-161b22?style=flat-square&logo=traefikproxy&logoColor=24A1C1" height="26" /> <img src="https://img.shields.io/badge/cert--manager-161b22?style=flat-square&logo=letsencrypt&logoColor=white" height="26" /></td></tr>
+<tr><td><b>Code</b></td><td><img src="https://skillicons.dev/icons?i=python,bash,java,spring,angular,ts,js,go,cpp&theme=dark" height="40" /></td></tr>
+<tr><td><b>OS</b></td><td><img src="https://skillicons.dev/icons?i=linux,ubuntu,git&theme=dark" height="40" /></td></tr>
+</table>
+
+<br/>
+
+## ◆ On the Roadmap
+
 <p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,gcp&theme=dark" />
-  <img src="https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
 </p>
 
-**Containers, Orchestration & GitOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" />
-  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" height="48" />
-</p>
+<br/>
 
-**CI/CD & Infrastructure as Code**
-<p>
-  <img src="https://skillicons.dev/icons?i=jenkins,githubactions,terraform,ansible&theme=dark" />
-</p>
-
-**Observability & Security**
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" height="48" />
-</p>
-
-**Languages & Frameworks**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,bash,go,java,spring,angular,ts,js,c,cpp&theme=dark" />
-</p>
-
-**Databases & OS**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis,linux,ubuntu&theme=dark" />
-</p>
-
----
-
-## 📊 GitHub Activity
+## ◆ GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YoussefAbidi69&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefAbidi69&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YoussefAbidi69&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&count_private=true&include_all_commits=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefAbidi69&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&langs_count=8" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YoussefAbidi69&theme=tokyonight&hide_border=true&background=0d1117" />
+  <img src="https://streak-stats.demolab.com/?user=YoussefAbidi69&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e&stroke=30363d" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefAbidi69&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="95%" />
-</p>
-
----
-
-## 🎯 Currently
-
-- 🔭 Working on my **end-of-study internship** in cloud computing & AI at **Next Step**
-- 🌱 Exploring **AIOps** — bringing AI into Kubernetes operations and incident response
-- 🛡️ Hardening my pipelines toward a full **DevSecOps** posture (policy-as-code, runtime security)
-- 🤝 Open to collaborations on **cloud-native**, **platform engineering** and **automation** projects
-
----
-
-<p align="center">
-  <a href="https://youssefabidi.me/"><img src="https://img.shields.io/badge/Website-youssefabidi.me-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/youssefabidi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YoussefAbidi69&label=Profile%20Views&color=0ea5e9&style=flat-square" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefAbidi69&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=f0f6fc&area=true&area_color=0ea5e9&hide_border=true" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" />
+  <img src="https://komarev.com/ghpvc/?username=YoussefAbidi69&label=profile%20views&color=0ea5e9&style=flat-square" />
 </p>
